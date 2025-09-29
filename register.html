@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Veterinaria</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #FFF9C4;
+      font-family: Arial, sans-serif;
+    }
+    .box {
+      background: #D7CCC8;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 300px;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+    }
+    button {
+      background: #FFE082;
+      color: #5D4037;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body background="360_F_627255132_MoI31drEEK4SdyrNsC6tx53ooEUxhdsL-removebg-preview.png" bgcolor="#FFF9C4"></body>
+  <div class="box">
+    <h2>Crear cuenta</h2>
+    <form id="registerForm">
+      <input type="text" id="newUser" placeholder="Usuario" required>
+      <input type="password" id="newPass" placeholder="Contraseña" required>
+      <button type="submit">Registrar</button>
+    </form>
+    <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+  </div>
+
+  <script>
+    const form = document.getElementById("registerForm");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const user = document.getElementById("newUser").value;
+      const pass = document.getElementById("newPass").value;
+
+      // Guardar en localStorage
+      localStorage.setItem("usuario", user);
+      localStorage.setItem("contraseña", pass);
+
+      alert("Cuenta creada con éxito 😺");
+      window.location.href = "pagina1.html"; // Redirige al login
+    });
+  </script>
+</body>
+</html>

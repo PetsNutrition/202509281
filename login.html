@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Veterinaria</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #FFF9C4; /* amarillo clarito */
+      font-family: Arial, sans-serif;
+    }
+
+    .login-box {
+      background: #D7CCC8; /* café con leche pastel */
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 300px;
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      color: #5D4037; /* café oscuro */
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #FFE082; /* amarillo miel */
+      color: #5D4037;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #FFECB3; /* amarillo crema */
+    }
+  </style>
+</head>
+<body background="360_F_627255132_MoI31drEEK4SdyrNsC6tx53ooEUxhdsL-removebg-preview.png" bgcolor="#FFF9C4"></body>
+  <div class="login-box">
+    <h2>Login</h2>
+    <form action="cerrarsesion.html"> <!-- 👈 Aquí va tu página principal -->
+      <input type="text" placeholder="Usuario" required>
+      <input type="password" placeholder="Contraseña" required>
+      <button type="submit" class="btn">Ingresar</button>
+    </form>
+  </div>
+
+</body>
+</html>
